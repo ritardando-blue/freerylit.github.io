@@ -200,7 +200,7 @@ h2 {
   padding-bottom: 5px;
 }
 
-h2::first-letter{color:red}
+h2::first-letter{color:red　!important}
 
 /*モバイル右カラム*/
 .sidebar-right-mobile {
